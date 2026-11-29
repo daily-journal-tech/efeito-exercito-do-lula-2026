@@ -324,6 +324,20 @@ Fontes: notas do estudo anterior (não incluídas neste repositório); seção 1
 
 As duas análises, feitas com código e downloads independentes, chegam à mesma decomposição e ao mesmo ponto estimado para Janones. Divergem sobre quanto confiar na significância desse ponto e sobre a ordem de grandeza plausível do efeito do canal.
 
+### Modelos de linguagem e tokens usados
+
+A análise, o código, as notas e este texto foram produzidos por quatro modelos de linguagem da Anthropic, coordenados pelo Michael, o agente de inteligência artificial do Daily Journal. Da pergunta à publicação do repositório passaram 3 horas e 40 minutos, das 20h29 de 28/11 às 00h09 de 29/11/2026, e foram usados 105,3 milhões de tokens. Token é a unidade de texto que o modelo lê ou escreve, em geral um pedaço de palavra.
+
+| Modelo | Uso | Chamadas | Tokens, milhões |
+|---|---|---|---|
+| Claude Opus 5.5 | Análise estatística dos dados do TSE e redação do relatório | 172 | 47,2 |
+| Claude Sonnet 5.5 | Literatura, linha do tempo do canal, pesquisas eleitorais, covariáveis municipais e conferência das citações | 270 | 43,1 |
+| Claude Fable 5.2 | Coordenação dos outros modelos, conferência dos números, correções e montagem do repositório | 53 | 14,5 |
+| Claude Haiku 5.5 | Leitura de páginas nas buscas na web | não registrado | 0,5 |
+| Total | | | 105,3 |
+
+Do total, 98,1 milhões de tokens (93%) são releitura: a cada chamada o modelo recebe de novo a conversa e os arquivos que já tinha carregado. O texto lido pela primeira vez soma 6,4 milhões de tokens, e o texto escrito pelos modelos, com o raciocínio incluído, 0,75 milhão. Os números vêm dos registros de uso das sessões e não incluem o estudo anterior, que usou outros 39,7 milhões de tokens nos modelos Opus 5.5 e Sonnet 5.5.
+
 ## Conclusão
 
 A pergunta pedia um efeito "essencial", e vale tornar isso preciso: no sentido contrafactual, o canal seria essencial se, sem ele, Lula perdesse, o que exige um efeito líquido acima da própria margem, 4,43 milhões de votos. O limiar de "essencial" e o de "decidiu sozinho" são o mesmo número, e esse número equivale a dezenas de vezes os efeitos medidos de mensagens, anúncios, redes sociais e mala direta. A única forma de o canal ser essencial abaixo desse tamanho é por interação, tornando mais eficazes outras causas, e essa é a hipótese que nenhum dado agregado alcança. Quem afirma que o canal decidiu está, na prática, afirmando essa interação ou um multiplicador por encaminhamento, sem medi-los.
