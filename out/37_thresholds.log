@@ -1,0 +1,25 @@
+margem_2t_votos: 4,430,191 
+conversoes_para_empatar: 2,215,095.5000 cada eleitor de Lula que votasse em Flávio tira 2 da margem
+conversoes_para_virar: 2,215,096 
+mobilizados_para_virar: 4,430,192 cada eleitor de Lula a menos (abstenção) tira 1 da margem
+fracao_seguidores_convertendo_1_25/10: 0.2051 
+fracao_seguidores_mobilizando_1_25/10: 0.4102 
+fracao_seguidores_convertendo_1_pico: 0.2032 
+fracao_seguidores_mobilizando_1_pico: 0.4064 
+literatura: Bond et al. 2012 / Jones et al. 2017, comparecimento por mensagem no Facebook (direto) | 0.39 pp por pessoa tratada x 10,8 mi = 42,120 votos a mais; efeito na margem 42,120 = 1.0% da margem; multiplicador necessário para virar: 105.2x
+literatura: Jones et al. 2017, ITT 2012 presidencial | 0.24 pp por pessoa tratada x 10,8 mi = 25,920 votos a mais; efeito na margem 25,920 = 0.6% da margem; multiplicador necessário para virar: 170.9x
+literatura: Aggarwal et al. 2023, anúncios, eleitores que pendiam a Biden | 0.4 pp por pessoa tratada x 10,8 mi = 43,200 votos a mais; efeito na margem 43,200 = 1.0% da margem; multiplicador necessário para virar: 102.6x
+literatura: Green & Gerber, mala direta de pressão social (média) | 2.3 pp por pessoa tratada x 10,8 mi = 248,400 votos a mais; efeito na margem 248,400 = 5.6% da margem; multiplicador necessário para virar: 17.8x
+literatura: Green & Gerber, porta a porta (seis cidades) | 7.1 pp por pessoa tratada x 10,8 mi = 766,800 votos a mais; efeito na margem 766,800 = 17.3% da margem; multiplicador necessário para virar: 5.8x
+literatura: Kalla & Broockman 2018, persuasão por contato, eleição geral | 0.58 pp por pessoa tratada x 10,8 mi = 62,640 conversões; efeito na margem 125,280 = 2.8% da margem; multiplicador necessário para virar: 35.4x
+literatura: Coppock, Hill & Vavreck 2020, um anúncio | 0.7 pp por pessoa tratada x 10,8 mi = 75,600 conversões; efeito na margem 151,200 = 3.4% da margem; multiplicador necessário para virar: 29.3x
+literatura: Allcott et al. 2024, desativação do Facebook (equivalente em voto, amostra) | 1.16 pp por pessoa tratada x 10,8 mi = 125,280 conversões; efeito na margem 250,560 = 5.7% da margem; multiplicador necessário para virar: 17.7x
+efeito_necessario_pp_por_seguidor_mobilizacao: 41.0203 todos os 10,8 mi tratados, todos eleitores, nenhum já certo de votar
+efeito_necessario_pp_por_seguidor_conversao: 20.5101 
+H1_margem_da_inclinacao_extra_2026_vs_2022_estimativa: 47,587.2730 votos líquidos para Lula da diferença de inclinação dentro do município (eleitores marginais votam como a seção)
+H1_margem_da_inclinacao_extra_2026_vs_2022_lo95: 42,584.7905 votos líquidos para Lula da diferença de inclinação dentro do município (eleitores marginais votam como a seção)
+H1_margem_da_inclinacao_extra_2026_vs_2022_hi95: 52,589.7555 votos líquidos para Lula da diferença de inclinação dentro do município (eleitores marginais votam como a seção)
+H1_eleitores_realocados_dentro_municipio: 127,301.1804 
+H2_votos_Lula_acima_do_municipio_menos_exposto_estimativa: 15,679.1708 votos de Lula em 2026 atribuíveis à afinidade local, relativos ao município mineiro com menor voto em Janones (limite superior)
+H2_votos_Lula_acima_do_municipio_menos_exposto_lo95: 5,115.3163 votos de Lula em 2026 atribuíveis à afinidade local, relativos ao município mineiro com menor voto em Janones (limite superior)
+H2_votos_Lula_acima_do_municipio_menos_exposto_hi95: 26,243.0252 votos de Lula em 2026 atribuíveis à afinidade local, relativos ao município mineiro com menor voto em Janones (limite superior)

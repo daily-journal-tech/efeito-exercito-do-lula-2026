@@ -1,0 +1,96 @@
+2014: 418165 sections; corr(err, pt1) unweighted = -0.234
+2018: 436356 sections; corr(err, pt1) unweighted = -0.023
+2022: 421386 sections; corr(err, pt1) unweighted = 0.115
+2026: 442279 sections; corr(err, pt1) unweighted = 0.246
+
+(a) rates by office (% of the office's votes)
+cargo       Dep. distrital  Dep. estadual  Dep. federal  Governador  Presidente  Senador
+ano  turno                                                                              
+2014 1.0              3.73           5.44          5.98        8.49        5.80    12.18
+     2.0               NaN            NaN           NaN        8.19        4.63      NaN
+2018 1.0              4.65           8.42          8.76       12.40        6.14    17.43
+     2.0               NaN            NaN           NaN       12.25        7.43      NaN
+2022 1.0              2.63           4.48          4.36        6.85        2.82     9.49
+     2.0               NaN            NaN           NaN        5.74        3.16      NaN
+2026 1.0              2.20           3.59          3.38        6.01        2.93     9.31
+     2.0               NaN            NaN           NaN        4.49        2.12      NaN
+cargo       Dep. distrital  Dep. estadual  Dep. federal  Governador  Presidente  Senador
+ano  turno                                                                              
+2014 1.0              4.76           7.73          8.80        6.37        3.84     9.92
+     2.0               NaN            NaN           NaN        2.55        1.71      NaN
+2018 1.0              5.18           6.23          6.40        5.48        2.65     8.93
+     2.0               NaN            NaN           NaN        3.63        2.14      NaN
+2022 1.0              4.90           6.38          6.09        4.68        1.59     7.58
+     2.0               NaN            NaN           NaN        3.07        1.42      NaN
+2026 1.0              4.29           5.59          5.17        4.06        1.84     7.49
+     2.0               NaN            NaN           NaN        2.26        1.12      NaN
+
+(b) fall in presidential blank+null (pp of electorate) per SD of each regressor
+ ano              spec           termo  coef_por_dp    lo95    hi95  r2_within      n
+2014          M_so_pt1             pt1       0.4767  0.3874  0.5661     0.0611 418165
+2014          M_so_err             err       0.5617  0.5106  0.6129     0.0863 418165
+2014        M_completo             err       0.5561  0.5259  0.5862     0.1486 418165
+2014        M_completo             pt1       0.4692  0.4121  0.5263     0.1486 418165
+2014        M_completo              T1       0.0977  0.0826  0.1128     0.1486 418165
+2014          S_so_pt1             pt1       0.0057 -0.1117  0.1230     0.0000   5570
+2014 S_erro_demografia             err       0.5177  0.4455  0.5899     0.3915   5570
+2014 S_erro_demografia literacy_15plus      -0.1395 -0.2435 -0.0355     0.3915   5570
+2014 S_erro_demografia         share60      -0.0400 -0.1119  0.0319     0.3915   5570
+2014 S_erro_demografia      log_income      -0.1477 -0.2157 -0.0798     0.3915   5570
+2014        S_completo             err       0.5190  0.4481  0.5900     0.3938   5570
+2014        S_completo             pt1      -0.0611 -0.1259  0.0036     0.3938   5570
+2014        S_completo literacy_15plus      -0.1619 -0.2633 -0.0605     0.3938   5570
+2014        S_completo         share60      -0.0411 -0.1133  0.0310     0.3938   5570
+2014        S_completo      log_income      -0.1634 -0.2309 -0.0960     0.3938   5570
+2018          M_so_pt1             pt1       0.4849  0.4018  0.5681     0.0549 436356
+2018          M_so_err             err       0.7041  0.6456  0.7627     0.1267 436356
+2018        M_completo             err       0.6348  0.5921  0.6776     0.1526 436356
+2018        M_completo             pt1       0.3313  0.2727  0.3898     0.1526 436356
+2018        M_completo              T1      -0.0568 -0.0831 -0.0305     0.1526 436356
+2018          S_so_pt1             pt1       0.1489  0.0732  0.2246     0.0373   5570
+2018 S_erro_demografia             err       0.3254  0.2495  0.4012     0.2568   5570
+2018 S_erro_demografia literacy_15plus      -0.0865 -0.1588 -0.0142     0.2568   5570
+2018 S_erro_demografia         share60       0.0987  0.0427  0.1547     0.2568   5570
+2018 S_erro_demografia      log_income      -0.1708 -0.2354 -0.1062     0.2568   5570
+2018        S_completo             err       0.3248  0.2473  0.4023     0.2569   5570
+2018        S_completo             pt1      -0.0160 -0.1009  0.0689     0.2569   5570
+2018        S_completo literacy_15plus      -0.0944 -0.1694 -0.0194     0.2569   5570
+2018        S_completo         share60       0.0979  0.0415  0.1543     0.2569   5570
+2018        S_completo      log_income      -0.1731 -0.2402 -0.1060     0.2569   5570
+2022          M_so_pt1             pt1       0.1653  0.1047  0.2259     0.0167 421386
+2022          M_so_err             err       0.3236  0.2754  0.3717     0.0676 421386
+2022        M_completo             err       0.3026  0.2618  0.3435     0.0727 421386
+2022        M_completo             pt1       0.0946  0.0562  0.1329     0.0727 421386
+2022        M_completo              T1       0.0058 -0.0027  0.0142     0.0727 421386
+2022          S_so_pt1             pt1       0.0178 -0.0157  0.0514     0.0023   5570
+2022 S_erro_demografia             err       0.0791  0.0511  0.1070     0.2275   5570
+2022 S_erro_demografia literacy_15plus      -0.0038 -0.0437  0.0360     0.2275   5570
+2022 S_erro_demografia         share60      -0.0037 -0.0255  0.0181     0.2275   5570
+2022 S_erro_demografia      log_income      -0.1039 -0.1350 -0.0729     0.2275   5570
+2022        S_completo             err       0.0993  0.0778  0.1208     0.2769   5570
+2022        S_completo             pt1      -0.1027 -0.1302 -0.0753     0.2769   5570
+2022        S_completo literacy_15plus      -0.0484 -0.0832 -0.0136     0.2769   5570
+2022        S_completo         share60      -0.0024 -0.0225  0.0178     0.2769   5570
+2022        S_completo      log_income      -0.1109 -0.1399 -0.0819     0.2769   5570
+2026          M_so_pt1             pt1       0.2342  0.1815  0.2869     0.0306 442279
+2026          M_so_err             err       0.4825  0.4541  0.5109     0.1389 442279
+2026        M_completo             err       0.4572  0.4351  0.4793     0.1490 442279
+2026        M_completo             pt1       0.1336  0.1110  0.1561     0.1490 442279
+2026        M_completo              T1       0.0508  0.0426  0.0591     0.1490 442279
+2026          S_so_pt1             pt1       0.1210  0.0871  0.1549     0.0687   5570
+2026 S_erro_demografia             err       0.2702  0.2373  0.3030     0.4018   5570
+2026 S_erro_demografia literacy_15plus       0.0079 -0.0304  0.0462     0.4018   5570
+2026 S_erro_demografia         share60       0.0351  0.0066  0.0636     0.4018   5570
+2026 S_erro_demografia      log_income      -0.0776 -0.1036 -0.0516     0.4018   5570
+2026        S_completo             err       0.2603  0.2287  0.2918     0.4081   5570
+2026        S_completo             pt1       0.0432  0.0163  0.0701     0.4081   5570
+2026        S_completo literacy_15plus       0.0256 -0.0131  0.0642     0.4081   5570
+2026        S_completo         share60       0.0336  0.0062  0.0609     0.4081   5570
+2026        S_completo      log_income      -0.0779 -0.1007 -0.0550     0.4081   5570
+
+(c) mechanical bounds
+ ano  bn_pres_1t  bn_pres_2t  queda_bn  nulos_pres_1t  nulos_pres_2t     comp_1t  taxa_nulo_pres_1t  excesso_nulo_vs_2022_votos
+2014  11099081.0   7141606.0 3957475.0      6678592.0      5219787.0 115122883.0                5.8                   3432097.7
+2018  10313159.0  11094698.0 -781539.0      7206222.0      8608105.0 117364654.0                6.1                   3896509.2
+2022   5452653.0   5700443.0 -247790.0      3487874.0      3930765.0 123682372.0                2.8                         0.0
+2026   5969801.0   4153801.0 1816000.0      3669003.0      2723305.0 125275835.0                2.9                    136192.9

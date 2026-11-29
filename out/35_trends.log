@@ -1,0 +1,14 @@
+exercito_2026 states with data: 24 | missing: ['AP', 'RO', 'AC']
+janones_2026 states with data: 27 | missing: []
+janones_2022 states with data: 27 | missing: []
+lula_2026 states with data: 27 | missing: []
+Coefficient of a 1-SD (between states) Trends index on the PT round-2 share of the electorate, pp; b_a = first slot, b_b = second
+teste  primario transformacao    b_a   se_a    b_b   se_b     dif     se  p_cr1  p_wild_webb  n_states  b_a_lo95  b_a_hi95  b_b_lo95  b_b_hi95  dif_lo95  dif_hi95  mde80_dif
+   T1      True           raw 0.3238 0.1446 0.0740 0.0448  0.2498 0.1585 0.1151        0.106        27    0.0403    0.6072   -0.0137    0.1617   -0.0609    0.5605     0.4439
+   T1      True          rank 0.2008 0.0834 0.0081 0.0805  0.1927 0.1239 0.1199        0.132        27    0.0373    0.3643   -0.1498    0.1660   -0.0501    0.4354     0.3468
+   T2      True           raw 0.2856 0.1262 0.0740 0.0448  0.2116 0.1463 0.1481        0.252        27    0.0383    0.5330   -0.0137    0.1617   -0.0752    0.4985     0.4098
+   T2      True          rank 0.4149 0.1655 0.0081 0.0805  0.4068 0.2017 0.0437        0.082        27    0.0905    0.7394   -0.1498    0.1660    0.0114    0.8022     0.5649
+   S1     False           raw 0.3238 0.1450 0.1065 0.1589  0.2173 0.1572 0.1670          NaN        24    0.0396    0.6079   -0.2049    0.4179   -0.0909    0.5255     0.4403
+   S1     False          rank 0.2008 0.0836 0.1183 0.0981  0.0825 0.1073 0.4421          NaN        24    0.0369    0.3647   -0.0741    0.3106   -0.1279    0.2929     0.3005
+   S2     False           raw 0.0792 0.2660 0.4698 0.2232 -0.3906 0.2430 0.1080          NaN        27   -0.4422    0.6007    0.0324    0.9072   -0.8669    0.0857     0.6805
+   S2     False          rank 0.0994 0.1922 0.2945 0.1565 -0.1951 0.1827 0.2855          NaN        27   -0.2773    0.4762   -0.0123    0.6013   -0.5532    0.1629     0.5115

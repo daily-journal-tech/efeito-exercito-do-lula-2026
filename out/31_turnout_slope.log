@@ -1,0 +1,50 @@
+2014 sections 418169 weighted mean dT -1.728
+2018 sections 436354 weighted mean dT -0.977
+2022 sections 421386 weighted mean dT 0.343
+2026 sections 442279 weighted mean dT 1.856
+
+Slope of between-round turnout change (pp) per 10 pp of PT round-1 valid share, within municipality, weights aptos
+spec   cluster  ano                    termo     est     se    lo95    hi95      p
+   A municipio 2014      inclinacao_por_10pp -0.1425 0.0496 -0.2398 -0.0452 0.0041
+   A municipio 2014 diferenca_2026_menos_ano  0.4847 0.0682  0.3510  0.6185 0.0000
+   A municipio 2018      inclinacao_por_10pp  0.1349 0.0178  0.1000  0.1697 0.0000
+   A municipio 2018 diferenca_2026_menos_ano  0.2074 0.0332  0.1423  0.2724 0.0000
+   A municipio 2022      inclinacao_por_10pp -0.0886 0.0154 -0.1187 -0.0585 0.0000
+   A municipio 2022 diferenca_2026_menos_ano  0.4308 0.0299  0.3723  0.4894 0.0000
+   A municipio 2026      inclinacao_por_10pp  0.3423 0.0286  0.2861  0.3984 0.0000
+   A        uf 2014      inclinacao_por_10pp -0.1425 0.0602 -0.2604 -0.0246 0.0179
+   A        uf 2014 diferenca_2026_menos_ano  0.4847 0.0872  0.3139  0.6556 0.0000
+   A        uf 2018      inclinacao_por_10pp  0.1349 0.0491  0.0386  0.2312 0.0060
+   A        uf 2018 diferenca_2026_menos_ano  0.2074 0.0621  0.0857  0.3290 0.0008
+   A        uf 2022      inclinacao_por_10pp -0.0886 0.0398 -0.1666 -0.0105 0.0262
+   A        uf 2022 diferenca_2026_menos_ano  0.4308 0.0615  0.3103  0.5514 0.0000
+   A        uf 2026      inclinacao_por_10pp  0.3423 0.0609  0.2229  0.4617 0.0000
+   B municipio 2014      inclinacao_por_10pp -0.2337 0.0226 -0.2781 -0.1894 0.0000
+   B municipio 2014 diferenca_2026_menos_ano  0.3943 0.0454  0.3052  0.4833 0.0000
+   B municipio 2018      inclinacao_por_10pp -0.0307 0.0223 -0.0744  0.0130 0.1686
+   B municipio 2018 diferenca_2026_menos_ano  0.1912 0.0204  0.1513  0.2311 0.0000
+   B municipio 2022      inclinacao_por_10pp -0.1762 0.0195 -0.2146 -0.1379 0.0000
+   B municipio 2022 diferenca_2026_menos_ano  0.3368 0.0181  0.3014  0.3722 0.0000
+   B municipio 2026      inclinacao_por_10pp  0.1605 0.0319  0.0979  0.2231 0.0000
+   B        uf 2014      inclinacao_por_10pp -0.2337 0.0305 -0.2935 -0.1739 0.0000
+   B        uf 2014 diferenca_2026_menos_ano  0.3943 0.0498  0.2967  0.4918 0.0000
+   B        uf 2018      inclinacao_por_10pp -0.0307 0.0508 -0.1302  0.0688 0.5456
+   B        uf 2018 diferenca_2026_menos_ano  0.1912 0.0458  0.1014  0.2811 0.0000
+   B        uf 2022      inclinacao_por_10pp -0.1762 0.0373 -0.2493 -0.1031 0.0000
+   B        uf 2022 diferenca_2026_menos_ano  0.3368 0.0321  0.2739  0.3996 0.0000
+   B        uf 2026      inclinacao_por_10pp  0.1605 0.0453  0.0717  0.2494 0.0004
+2014 SD of pt1 within municipality (weighted, pp): 8.76
+2018 SD of pt1 within municipality (weighted, pp): 8.72
+2022 SD of pt1 within municipality (weighted, pp): 7.61
+2026 SD of pt1 within municipality (weighted, pp): 7.27
+
+Within-municipality change in PT / opponent votes per 100 extra voters in a section (unweighted OLS, cluster municipality)
+ ano desfecho  por_100_eleitores_a_mais  lo95  hi95
+2014     d_pt                     19.53  8.68 30.38
+2014    d_opp                      7.93  3.64 12.23
+2018     d_pt                     36.58 32.25 40.91
+2018    d_opp                     36.51 33.45 39.57
+2022     d_pt                     54.80 53.51 56.08
+2022    d_opp                     43.26 41.37 45.16
+2026     d_pt                     64.48 62.42 66.53
+2026    d_opp                     37.29 35.32 39.26

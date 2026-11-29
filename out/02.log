@@ -1,0 +1,5 @@
+ibge_censo_idade 55700 data/ibge_censo_idade/ibge_censo_idade.csv
+ibge_censo_alfabetizacao 5570 data/ibge_censo_alfabetizacao/ibge_censo_alfabetizacao.csv
+ibge_censo_internet_domicilio 16710 data/ibge_censo_internet_domicilio/ibge_censo_internet_domicilio.csv
+ibge_censo_renda 11140 data/ibge_censo_renda/ibge_censo_renda.csv
+censo 0

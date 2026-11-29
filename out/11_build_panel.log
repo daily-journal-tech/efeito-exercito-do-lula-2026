@@ -1,0 +1,32 @@
+=== 2026
+sections in detalhe, both rounds: [(499248, 499248, 499248)]
+sections with aptos differing between rounds: [(55722, 74692.0)]
+votes-file sections absent from detalhe: [(0,)]
+sections where votes != comparecimento (r1, r2): [(0, 0)]
+negative abstention rows: [(6,)]
+domestic sections without IBGE code: [(0,)]
+national totals: {'aptos': 158745502.0, 'aptos2': 158745502.0, 'comp1': 125275835.0, 'comp2': 128236074.0, 'r1_pt': 53879538.0, 'r1_opp': 56104503.0, 'r1_t1': 3448569.0, 'r1_t2': 2675887.0, 'r1_t3': 2605148.0, 'r1_oth': 592389.0, 'r1_bn': 5969801.0, 'r1_abst': 33469667, 'r2_pt': 64256232.0, 'r2_opp': 59826041.0, 'r2_bn': 4153801.0, 'r2_abst': 30509428, 'n_secoes': 499248}
+=== 2022
+sections in detalhe, both rounds: [(472075, 472075, 472075)]
+sections with aptos differing between rounds: [(49710, 72306.0)]
+votes-file sections absent from detalhe: [(0,)]
+sections where votes != comparecimento (r1, r2): [(0, 0)]
+negative abstention rows: [(0,)]
+domestic sections without IBGE code: [(0,)]
+national totals: {'aptos': 156454011.0, 'aptos2': 156454011.0, 'comp1': 123682372.0, 'comp2': 124252796.0, 'r1_pt': 57259504.0, 'r1_opp': 51072345.0, 'r1_t1': 4915423.0, 'r1_t2': 3599287.0, 'r1_t3': 559708.0, 'r1_oth': 823452.0, 'r1_bn': 5452653.0, 'r1_abst': 32771639, 'r2_pt': 60345999.0, 'r2_opp': 58206354.0, 'r2_bn': 5700443.0, 'r2_abst': 32201215, 'n_secoes': 472075}
+=== 2018
+sections in detalhe, both rounds: [(454490, 454490, 454490)]
+sections with aptos differing between rounds: [(17026, 24103.0)]
+votes-file sections absent from detalhe: [(0,)]
+sections where votes != comparecimento (r1, r2): [(0, 0)]
+negative abstention rows: [(1,)]
+domestic sections without IBGE code: [(0,)]
+national totals: {'aptos': 147306295.0, 'aptos2': 147306294.0, 'comp1': 117364654.0, 'comp2': 115933451.0, 'r1_pt': 31342051.0, 'r1_opp': 49277010.0, 'r1_t1': 13344371.0, 'r1_t2': 5096350.0, 'r1_t3': 2679745.0, 'r1_oth': 5311222.0, 'r1_bn': 10313905.0, 'r1_abst': 29941641, 'r2_pt': 47040906.0, 'r2_opp': 57797847.0, 'r2_bn': 11094698.0, 'r2_abst': 31372844, 'n_secoes': 454490}
+=== 2014
+sections in detalhe, both rounds: [(428894, 428894, 428894)]
+sections with aptos differing between rounds: [(9571, 15202.0)]
+votes-file sections absent from detalhe: [(0,)]
+sections where votes != comparecimento (r1, r2): [(0, 0)]
+negative abstention rows: [(0,)]
+domestic sections without IBGE code: [(0,)]
+national totals: {'aptos': 142822046.0, 'aptos2': 142822046.0, 'comp1': 115122883.0, 'comp2': 112683879.0, 'r1_pt': 43267668.0, 'r1_opp': 34897211.0, 'r1_t1': 22176619.0, 'r1_t2': 1612186.0, 'r1_t3': 780513.0, 'r1_oth': 1289605.0, 'r1_bn': 11099081.0, 'r1_abst': 27699163, 'r2_pt': 54501118.0, 'r2_opp': 51041155.0, 'r2_bn': 7141606.0, 'r2_abst': 30138167, 'n_secoes': 428894}

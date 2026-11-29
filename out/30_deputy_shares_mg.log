@@ -1,0 +1,20 @@
+Installed 6 packages in 92ms
+2018 MG municipalities 853 | Janones votes 178660 of 10087536 (1.77% of valid federal-deputy votes in MG); party AVANTE | municipalities with Janones > 0: 850
+2022 MG municipalities 853 | Janones votes 238967 of 11181098 (2.14% of valid federal-deputy votes in MG); party AVANTE | municipalities with Janones > 0: 853
+2026 MG municipalities 853 | Janones votes 78780 of 11380151 (0.69% of valid federal-deputy votes in MG); party REDE | municipalities with Janones > 0: 853
+Janones municipal share, summary (%):
+ano      2018    2022    2026
+count  853.00  853.00  853.00
+mean     1.58    2.24    0.71
+std      2.54    2.15    0.71
+min      0.00    0.35    0.03
+25%      0.57    1.27    0.37
+50%      0.98    1.90    0.57
+75%      1.64    2.68    0.83
+max     44.11   42.08   11.87
+correlation of municipal shares across years:
+ano    2018   2022   2026
+ano                      
+2018  1.000  0.804  0.748
+2022  0.804  1.000  0.863
+2026  0.748  0.863  1.000
