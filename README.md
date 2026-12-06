@@ -1,5 +1,7 @@
 # O canal "Exército do Lula" e a virada do 2º turno de 2026
 
+## Este é um experimento de uma pesquisa em Ciência Política, conduzida por IAs e humanos.
+
 Estudo do [Daily Journal](https://dailyjournal.news) sobre uma pergunta: existe evidência empírica verificável de que André Janones ou o canal de WhatsApp "Exército do Lula" causaram a virada de votos entre o 1º e o 2º turno da eleição presidencial de 2026?
 
 **Resposta: não, e os dados públicos também não permitem descartar que tenham contribuído.** O efeito do canal não é identificável com o que existe hoje.
